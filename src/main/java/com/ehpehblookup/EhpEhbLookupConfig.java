@@ -30,12 +30,23 @@ public interface EhpEhbLookupConfig extends Config
 		return true;
 	}
 
+	@ConfigItem(
+		keyName = "clanRank",
+		name = "Show clan rank",
+		description = "Show the clan rank earned from the player's combined Wise Old Man EHP + EHB (Fish up to Black Scimmy)",
+		position = 3
+	)
+	default boolean clanRank()
+	{
+		return true;
+	}
+
 	@Range(min = 1, max = 60)
 	@ConfigItem(
 		keyName = "cacheMinutes",
 		name = "Cache results (minutes)",
 		description = "Reuse a successful lookup for this long instead of contacting the sites again. TempleOSRS asks for no more than about 5 requests per minute.",
-		position = 3
+		position = 4
 	)
 	default int cacheMinutes()
 	{
