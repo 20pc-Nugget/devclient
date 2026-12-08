@@ -22,7 +22,6 @@ import okhttp3.Response;
 public class WiseOldManProvider implements StatsProvider
 {
 	private static final String API = "https://api.wiseoldman.net/v2/players";
-	private static final String USER_AGENT = "RuneLite EHP-EHB-Lookup plugin";
 	private static final MediaType JSON = MediaType.parse("application/json");
 
 	private final OkHttpClient http;
