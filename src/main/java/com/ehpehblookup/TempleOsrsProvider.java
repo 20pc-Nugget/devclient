@@ -22,8 +22,7 @@ import okhttp3.Response;
 public class TempleOsrsProvider implements StatsProvider
 {
 	private static final String API = "https://templeosrs.com/api/player_stats.php";
-	private static final String USER_AGENT = "RuneLite EHP-EHB-Lookup plugin";
-
+	
 	private final OkHttpClient http;
 
 	@Inject
