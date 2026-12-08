@@ -6,6 +6,8 @@ package com.ehpehblookup;
  */
 public interface StatsProvider
 {
+	String USER_AGENT = "EHP-EHB-Lookup/1.0 (+https://github.com/20pc-Nugget/devclient)";
+
 	String getName();
 
 	/** Link to the player's page on the site, opened when the site title is clicked. */
